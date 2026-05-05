@@ -1,0 +1,110 @@
+@primary-color: #2c1b2e;
+@card-color: #b2d8d8;
+@text-color: white;
+
+.container {
+  background: black;
+  padding: 20px;
+
+  .profile {
+    background: @primary-color;
+    text-align: center;
+    color: @text-color;
+    padding: 30px;
+    border-radius: 10px;
+
+    h1 {
+      font-size: 28px;
+    }
+
+    p {
+      margin: 10px 0;
+    }
+
+    .buttons {
+      margin: 15px;
+
+      button {
+        background: lighten(@primary-color, 20%);
+        color: white;
+        border: none;
+        padding: 10px 15px;
+        margin: 5px;
+        cursor: pointer;
+        border-radius: 5px;
+
+        &:hover {
+          background: darken(@primary-color, 10%);
+        }
+      }
+    }
+
+    .cards {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 30px;
+      margin-top: 50px;
+      flex-wrap: wrap;
+
+      .card {
+        background: @card-color;
+        padding: 20px;
+        width: 260px;
+        border-radius: 8px;
+        color: black;
+        font-weight: 500;
+        text-align: center;
+        transition: 0.3s;
+      }
+
+      // 👇 Different angles like design
+      .card:nth-child(1) {
+        transform: rotate(-8deg);
+      }
+
+      .card:nth-child(2) {
+        transform: rotate(0deg);
+      }
+
+      .card:nth-child(3) {
+        transform: rotate(8deg);
+      }
+
+      // Hover effect (looks premium)
+      .card:hover {
+        transform: scale(1.05) rotate(0deg);
+      }
+    }
+  }
+}
+
+// MOBILE (small screens)
+@media (max-width: 768px) {
+  .profile {
+    padding: 20px;
+
+    h1 {
+      font-size: 22px;
+    }
+
+    .cards {
+      flex-direction: column;
+      gap: 20px;
+
+      .card {
+        width: 90%;
+        transform: none !important;
+      }
+    }
+  }
+}
+
+// TABLET
+@media (min-width: 769px) and (max-width: 1024px) {
+  .cards {
+    .card {
+      width: 45%;
+    }
+  }
+}

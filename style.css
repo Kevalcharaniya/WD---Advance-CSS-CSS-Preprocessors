@@ -1,0 +1,83 @@
+.container {
+  background: black;
+  padding: 20px;
+}
+.container .profile {
+  background: #2c1b2e;
+  text-align: center;
+  color: white;
+  padding: 30px;
+  border-radius: 10px;
+}
+.container .profile h1 {
+  font-size: 28px;
+}
+.container .profile p {
+  margin: 10px 0;
+}
+.container .profile .buttons {
+  margin: 15px;
+}
+.container .profile .buttons button {
+  background: #69416e;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  margin: 5px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+.container .profile .buttons button:hover {
+  background: #0d080e;
+}
+.container .profile .cards {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  margin-top: 50px;
+  flex-wrap: wrap;
+}
+.container .profile .cards .card {
+  background: #b2d8d8;
+  padding: 20px;
+  width: 260px;
+  border-radius: 8px;
+  color: black;
+  font-weight: 500;
+  text-align: center;
+  transition: 0.3s;
+}
+.container .profile .cards .card:nth-child(1) {
+  transform: rotate(-8deg);
+}
+.container .profile .cards .card:nth-child(2) {
+  transform: rotate(0deg);
+}
+.container .profile .cards .card:nth-child(3) {
+  transform: rotate(8deg);
+}
+.container .profile .cards .card:hover {
+  transform: scale(1.05) rotate(0deg);
+}
+@media (max-width: 768px) {
+  .profile {
+    padding: 20px;
+  }
+  .profile h1 {
+    font-size: 22px;
+  }
+  .profile .cards {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .profile .cards .card {
+    width: 90%;
+    transform: none !important;
+  }
+}
+@media (min-width: 769px) and (max-width: 1024px) {
+  .cards .card {
+    width: 45%;
+  }
+}
